@@ -203,24 +203,13 @@
   ],
   "reminders": [
    {
-    "date": "2026-11-26",
-    "kind": "meeting",
-    "text": "投資活動",
-    "time": "14:00",
-    "done": [
-     "d3",
-     "d1",
-     "d0",
-     "soon"
-    ]
-   },
-   {
     "date": "2026-12-01",
     "kind": "meeting",
     "text": "投資活動",
     "time": "15:00",
     "done": [
-     "d3"
+     "d3",
+     "d1"
     ]
    }
   ],
@@ -1008,7 +997,9 @@
     "kind": "meeting",
     "text": "法說會",
     "time": "14:30",
-    "done": []
+    "done": [
+     "d3"
+    ]
    }
   ],
   "init": true
@@ -2259,20 +2250,7 @@
     "text": "投資活動"
    }
   ],
-  "reminders": [
-   {
-    "date": "2026-11-26",
-    "kind": "meeting",
-    "text": "投資活動",
-    "time": "14:00",
-    "done": [
-     "d3",
-     "d1",
-     "d0",
-     "soon"
-    ]
-   }
-  ],
+  "reminders": [],
   "init": true,
   "mats": [
    "https://mopsov.twse.com.tw/nas/STR/370620261126M001.pdf",
@@ -2494,7 +2472,9 @@
     "kind": "meeting",
     "text": "投資活動",
     "time": "09:30",
-    "done": []
+    "done": [
+     "d3"
+    ]
    }
   ],
   "init": true,
@@ -2795,20 +2775,7 @@
     "text": "法說會"
    }
   ],
-  "reminders": [
-   {
-    "date": "2026-11-26",
-    "kind": "meeting",
-    "text": "法說會",
-    "time": "15:00",
-    "done": [
-     "d3",
-     "d1",
-     "d0",
-     "soon"
-    ]
-   }
-  ],
+  "reminders": [],
   "init": true,
   "mats": [
    "https://mopsov.twse.com.tw/nas/STR/288020261126M001.pdf",
@@ -3591,7 +3558,9 @@
     "kind": "meeting",
     "text": "投資活動",
     "time": "10:40",
-    "done": []
+    "done": [
+     "d3"
+    ]
    },
    {
     "date": "2026-12-04",
@@ -4023,20 +3992,7 @@
     "text": "投資活動"
    }
   ],
-  "reminders": [
-   {
-    "date": "2026-11-26",
-    "kind": "meeting",
-    "text": "投資活動",
-    "time": "15:15",
-    "done": [
-     "d3",
-     "d1",
-     "d0",
-     "soon"
-    ]
-   }
-  ],
+  "reminders": [],
   "init": true,
   "mats": [
    "https://mopsov.twse.com.tw/nas/STR/644220261124M001.pdf",
@@ -4322,7 +4278,9 @@
     "kind": "meeting",
     "text": "投資活動",
     "time": "09:30",
-    "done": []
+    "done": [
+     "d3"
+    ]
    }
   ],
   "init": true,
@@ -4855,7 +4813,8 @@
     "text": "投資活動",
     "time": "09:30",
     "done": [
-     "d3"
+     "d3",
+     "d1"
     ]
    },
    {
@@ -4972,12 +4931,6 @@
   ],
   "meetings": [
    {
-    "date": "2026-10-30",
-    "mat": true,
-    "late": false,
-    "text": "法說會"
-   },
-   {
     "date": "2026-11-17",
     "mat": false,
     "late": true,
@@ -5015,7 +4968,8 @@
     "text": "投資活動",
     "time": "10:15",
     "done": [
-     "d3"
+     "d3",
+     "d1"
     ]
    },
    {
@@ -5223,7 +5177,9 @@
     "kind": "meeting",
     "text": "投資活動",
     "time": "15:40",
-    "done": []
+    "done": [
+     "d3"
+    ]
    },
    {
     "date": "2026-12-09",
@@ -6835,7 +6791,8 @@
     "time": "15:00",
     "done": [
      "d3",
-     "d1"
+     "d1",
+     "d0"
     ]
    }
   ],
