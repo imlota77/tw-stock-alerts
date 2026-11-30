@@ -1653,7 +1653,7 @@
   "meetings": [
    {
     "date": "2026-11-30",
-    "mat": false,
+    "mat": true,
     "late": false,
     "text": "投資活動"
    }
@@ -1672,7 +1672,10 @@
     ]
    }
   ],
-  "init": true
+  "init": true,
+  "mats": [
+   "https://mopsov.twse.com.tw/nas/STR/181520261130M001.pdf"
+  ]
  },
  "2891": {
   "seen": [
@@ -1719,7 +1722,7 @@
   "meetings": [
    {
     "date": "2026-11-30",
-    "mat": false,
+    "mat": true,
     "late": false,
     "text": "法說會"
    }
@@ -1738,7 +1741,10 @@
     ]
    }
   ],
-  "init": true
+  "init": true,
+  "mats": [
+   "https://mopsov.twse.com.tw/nas/STR/289120261130M001.pdf"
+  ]
  },
  "2892": {
   "seen": [
