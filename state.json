@@ -1128,7 +1128,7 @@
    },
    {
     "date": "2026-12-01",
-    "mat": false,
+    "mat": true,
     "late": false,
     "text": "投資活動"
    }
@@ -1152,7 +1152,9 @@
    "https://mopsov.twse.com.tw/nas/STR/288220261117M001.pdf",
    "https://mopsov.twse.com.tw/nas/STR/288220261117E001.pdf",
    "https://mopsov.twse.com.tw/nas/STR/288220261127M001.pdf",
-   "https://mopsov.twse.com.tw/nas/STR/288220261127E001.pdf"
+   "https://mopsov.twse.com.tw/nas/STR/288220261127E001.pdf",
+   "https://mopsov.twse.com.tw/nas/STR/288220261130M001.pdf",
+   "https://mopsov.twse.com.tw/nas/STR/288220261130E001.pdf"
   ]
  },
  "2881": {
