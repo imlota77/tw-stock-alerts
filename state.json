@@ -1021,7 +1021,7 @@
   "meetings": [
    {
     "date": "2026-12-03",
-    "mat": false,
+    "mat": true,
     "late": false,
     "text": "法說會"
    }
@@ -1040,7 +1040,11 @@
     ]
    }
   ],
-  "init": true
+  "init": true,
+  "mats": [
+   "https://mopsov.twse.com.tw/nas/STR/288320261203M001.pdf",
+   "https://mopsov.twse.com.tw/nas/STR/288320261203E001.pdf"
+  ]
  },
  "2882": {
   "seen": [
@@ -3495,7 +3499,8 @@
   "rev": [
    "11508",
    "11509",
-   "11510"
+   "11510",
+   "11511"
   ],
   "reports": [
    "115Q2",
