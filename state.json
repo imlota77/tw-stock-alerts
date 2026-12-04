@@ -155,12 +155,6 @@
   "warned": [],
   "meetings": [
    {
-    "date": "2026-11-04",
-    "mat": true,
-    "late": false,
-    "text": "投資活動"
-   },
-   {
     "date": "2026-11-10",
     "mat": false,
     "late": true,
@@ -216,18 +210,6 @@
    }
   ],
   "reminders": [
-   {
-    "date": "2026-12-01",
-    "kind": "meeting",
-    "text": "投資活動",
-    "time": "15:00",
-    "done": [
-     "d3",
-     "d1",
-     "d0",
-     "soon"
-    ]
-   },
    {
     "date": "2026-12-03",
     "kind": "meeting",
@@ -1167,17 +1149,6 @@
    }
   ],
   "reminders": [
-   {
-    "date": "2026-12-01",
-    "kind": "meeting",
-    "text": "投資活動",
-    "time": "16:00",
-    "done": [
-     "d1",
-     "d0",
-     "soon"
-    ]
-   },
    {
     "date": "2026-12-03",
     "kind": "meeting",
@@ -3643,7 +3614,7 @@
    {
     "date": "2026-12-04",
     "mat": false,
-    "late": false,
+    "late": true,
     "text": "投資活動"
    },
    {
@@ -4497,7 +4468,7 @@
    {
     "date": "2026-12-04",
     "mat": false,
-    "late": false,
+    "late": true,
     "text": "投資活動"
    }
   ],
@@ -4766,7 +4737,9 @@
     "kind": "meeting",
     "text": "投資活動",
     "time": "14:00",
-    "done": []
+    "done": [
+     "d3"
+    ]
    }
   ],
   "init": true,
@@ -4976,23 +4949,11 @@
    {
     "date": "2026-12-04",
     "mat": false,
-    "late": false,
+    "late": true,
     "text": "投資活動"
    }
   ],
   "reminders": [
-   {
-    "date": "2026-12-01",
-    "kind": "meeting",
-    "text": "投資活動",
-    "time": "09:30",
-    "done": [
-     "d3",
-     "d1",
-     "d0",
-     "soon"
-    ]
-   },
    {
     "date": "2026-12-02",
     "kind": "meeting",
@@ -5153,18 +5114,6 @@
    }
   ],
   "reminders": [
-   {
-    "date": "2026-12-01",
-    "kind": "meeting",
-    "text": "投資活動",
-    "time": "10:15",
-    "done": [
-     "d3",
-     "d1",
-     "d0",
-     "soon"
-    ]
-   },
    {
     "date": "2026-12-09",
     "kind": "meeting",
