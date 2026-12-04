@@ -23,8 +23,8 @@
  ],
  "bls_calls": {
   "day": "2026-12-04",
-  "n": 21,
-  "last": 1796393726.33083
+  "n": 22,
+  "last": 1796394637.225699
  },
  "cpi": [
   2026,
@@ -53,7 +53,9 @@
   "2026-11-18|day": true,
   "2026-11-18|res": true
  },
- "last_errors": {},
+ "last_errors": {
+  "pce": "TimeoutError('The read operation timed out')"
+ },
  "pce": [
   2026,
   10
