@@ -23,8 +23,8 @@
  ],
  "bls_calls": {
   "day": "2026-12-04",
-  "n": 13,
-  "last": 1796390721.860119
+  "n": 14,
+  "last": 1796391042.558787
  },
  "cpi": [
   2026,
@@ -54,7 +54,7 @@
   "2026-11-18|res": true
  },
  "last_errors": {
-  "bls": "TypeError('cannot unpack non-iterable NoneType object')"
+  "bls": "<HTTPError 503: 'Service Unavailable'>"
  },
  "pce": [
   2026,
