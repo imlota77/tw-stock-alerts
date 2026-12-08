@@ -1319,7 +1319,8 @@
     "text": "投資活動",
     "time": "09:00",
     "done": [
-     "d1"
+     "d1",
+     "d0"
     ]
    }
   ],
@@ -1618,7 +1619,8 @@
     "text": "投資活動",
     "time": "09:00",
     "done": [
-     "d1"
+     "d1",
+     "d0"
     ]
    }
   ],
@@ -1986,7 +1988,9 @@
     "kind": "meeting",
     "text": "投資活動",
     "time": "15:00",
-    "done": []
+    "done": [
+     "d1"
+    ]
    }
   ],
   "init": true,
@@ -2751,7 +2755,8 @@
   "rev": [
    "11508",
    "11509",
-   "11510"
+   "11510",
+   "11511"
   ],
   "reports": [
    "115Q2",
@@ -3479,7 +3484,7 @@
    },
    {
     "date": "2026-12-09",
-    "mat": false,
+    "mat": true,
     "late": false,
     "text": "投資活動"
    }
@@ -3491,7 +3496,8 @@
     "text": "投資活動",
     "time": "09:00",
     "done": [
-     "d1"
+     "d1",
+     "d0"
     ]
    }
   ],
@@ -3500,7 +3506,9 @@
    "https://mopsov.twse.com.tw/nas/STR/313120261110M001.pdf",
    "https://mopsov.twse.com.tw/nas/STR/313120261110E001.pdf",
    "https://mopsov.twse.com.tw/nas/STR/313120261127M001.pdf",
-   "https://mopsov.twse.com.tw/nas/STR/313120261127E001.pdf"
+   "https://mopsov.twse.com.tw/nas/STR/313120261127E001.pdf",
+   "https://mopsov.twse.com.tw/nas/STR/313120261207M001.pdf",
+   "https://mopsov.twse.com.tw/nas/STR/313120261207E001.pdf"
   ]
  },
  "6196": {
@@ -4481,7 +4489,8 @@
     "text": "投資活動",
     "time": "09:00",
     "done": [
-     "d1"
+     "d1",
+     "d0"
     ]
    }
   ],
