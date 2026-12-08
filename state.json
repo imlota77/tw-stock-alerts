@@ -4577,7 +4577,7 @@
    },
    {
     "date": "2026-12-08",
-    "mat": false,
+    "mat": true,
     "late": false,
     "text": "投資活動"
    }
@@ -4599,7 +4599,9 @@
   "init": true,
   "mats": [
    "https://mopsov.twse.com.tw/nas/STR/664020261112M001.pdf",
-   "https://mopsov.twse.com.tw/nas/STR/664020261112E001.pdf"
+   "https://mopsov.twse.com.tw/nas/STR/664020261112E001.pdf",
+   "https://mopsov.twse.com.tw/nas/STR/664020261208M001.pdf",
+   "https://mopsov.twse.com.tw/nas/STR/664020261208E001.pdf"
   ]
  },
  "6667": {
