@@ -5633,7 +5633,8 @@
    "115/11/11|13:32:38|本公司受邀參加Daiwa Investment Confer",
    "115/11/16|13:39:02|本公司受邀參加Macquarie Taiwan Confer",
    "115/11/20|13:35:16|本公司受邀參加Citi Taiwan Corporate D",
-   "115/12/02|13:33:28|本公司受邀參加Fubon & TWSE Taiwan Cor"
+   "115/12/02|13:33:28|本公司受邀參加Fubon & TWSE Taiwan Cor",
+   "115/12/08|14:19:00|本公司受邀參加凱基證券投資論壇"
   ],
   "rev": [
    "11508",
@@ -5670,9 +5671,25 @@
     "mat": false,
     "late": true,
     "text": "投資活動"
+   },
+   {
+    "date": "2026-12-09",
+    "mat": false,
+    "late": false,
+    "text": "投資活動"
    }
   ],
-  "reminders": [],
+  "reminders": [
+   {
+    "date": "2026-12-09",
+    "kind": "meeting",
+    "text": "投資活動",
+    "time": "09:10",
+    "done": [
+     "d1"
+    ]
+   }
+  ],
   "init": true,
   "mats": [
    "https://mopsov.twse.com.tw/nas/STR/240820261111M001.pdf",
