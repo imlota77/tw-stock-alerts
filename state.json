@@ -207,7 +207,7 @@
    {
     "date": "2026-12-09",
     "mat": false,
-    "late": false,
+    "late": true,
     "text": "投資活動"
    }
   ],
@@ -1201,12 +1201,6 @@
     "text": "法說會"
    },
    {
-    "date": "2026-11-09",
-    "mat": true,
-    "late": false,
-    "text": "投資活動"
-   },
-   {
     "date": "2026-11-11",
     "mat": true,
     "late": false,
@@ -2170,7 +2164,8 @@
     "time": "14:00",
     "done": [
      "d3",
-     "d1"
+     "d1",
+     "d0"
     ]
    },
    {
@@ -2179,7 +2174,8 @@
     "text": "投資活動",
     "time": "14:30",
     "done": [
-     "d1"
+     "d1",
+     "d0"
     ]
    }
   ],
@@ -2387,7 +2383,7 @@
    {
     "date": "2026-12-09",
     "mat": false,
-    "late": false,
+    "late": true,
     "text": "投資活動"
    }
   ],
@@ -2684,7 +2680,8 @@
     "text": "投資活動",
     "time": "15:00",
     "done": [
-     "d1"
+     "d1",
+     "d0"
     ]
    }
   ],
@@ -2752,12 +2749,6 @@
   ],
   "meetings": [
    {
-    "date": "2026-11-09",
-    "mat": true,
-    "late": false,
-    "text": "投資活動"
-   },
-   {
     "date": "2026-11-19",
     "mat": true,
     "late": false,
@@ -2771,7 +2762,7 @@
    },
    {
     "date": "2026-12-10",
-    "mat": false,
+    "mat": true,
     "late": false,
     "text": "投資活動"
    }
@@ -2783,7 +2774,8 @@
     "text": "投資活動",
     "time": "14:30",
     "done": [
-     "d1"
+     "d1",
+     "d0"
     ]
    }
   ],
@@ -2796,7 +2788,9 @@
    "https://mopsov.twse.com.tw/nas/STR/130320261118M001.pdf",
    "https://mopsov.twse.com.tw/nas/STR/130320261118E001.pdf",
    "https://mopsov.twse.com.tw/nas/STR/130320261202M001.pdf",
-   "https://mopsov.twse.com.tw/nas/STR/130320261202E001.pdf"
+   "https://mopsov.twse.com.tw/nas/STR/130320261202E001.pdf",
+   "https://mopsov.twse.com.tw/nas/STR/130320261209M001.pdf",
+   "https://mopsov.twse.com.tw/nas/STR/130320261209E001.pdf"
   ]
  },
  "2880": {
@@ -2915,12 +2909,6 @@
    "dl115Q3_0"
   ],
   "meetings": [
-   {
-    "date": "2026-11-09",
-    "mat": false,
-    "late": true,
-    "text": "投資活動"
-   },
    {
     "date": "2026-11-11",
     "mat": false,
@@ -3162,7 +3150,8 @@
     "text": "投資活動",
     "time": "14:00",
     "done": [
-     "d1"
+     "d1",
+     "d0"
     ]
    }
   ],
@@ -3594,7 +3583,7 @@
    {
     "date": "2026-12-09",
     "mat": false,
-    "late": false,
+    "late": true,
     "text": "投資活動"
    }
   ],
@@ -3827,7 +3816,7 @@
   "meetings": [
    {
     "date": "2026-12-10",
-    "mat": false,
+    "mat": true,
     "late": false,
     "text": "投資活動"
    }
@@ -3840,11 +3829,16 @@
     "time": "14:30",
     "done": [
      "d3",
-     "d1"
+     "d1",
+     "d0"
     ]
    }
   ],
-  "init": true
+  "init": true,
+  "mats": [
+   "https://mopsov.twse.com.tw/nas/STR/336320261209M001.pdf",
+   "https://mopsov.twse.com.tw/nas/STR/336320261209E001.pdf"
+  ]
  },
  "3163": {
   "seen": [
@@ -4860,7 +4854,7 @@
    {
     "date": "2026-12-09",
     "mat": false,
-    "late": false,
+    "late": true,
     "text": "投資活動"
    },
    {
@@ -5025,7 +5019,7 @@
    {
     "date": "2026-12-09",
     "mat": false,
-    "late": false,
+    "late": true,
     "text": "投資活動"
    }
   ],
@@ -5223,7 +5217,7 @@
    {
     "date": "2026-12-09",
     "mat": false,
-    "late": false,
+    "late": true,
     "text": "投資活動"
    },
    {
@@ -5534,7 +5528,7 @@
    {
     "date": "2026-12-09",
     "mat": false,
-    "late": false,
+    "late": true,
     "text": "投資活動"
    },
    {
@@ -5564,7 +5558,8 @@
     "time": "13:30",
     "done": [
      "d3",
-     "d1"
+     "d1",
+     "d0"
     ]
    }
   ],
@@ -5784,7 +5779,7 @@
    {
     "date": "2026-12-09",
     "mat": false,
-    "late": false,
+    "late": true,
     "text": "投資活動"
    }
   ],
