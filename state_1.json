@@ -663,7 +663,8 @@
     "text": "投資活動",
     "time": "15:00",
     "done": [
-     "d1"
+     "d1",
+     "d0"
     ]
    }
   ],
@@ -1331,7 +1332,7 @@
    {
     "date": "2026-12-09",
     "mat": false,
-    "late": false,
+    "late": true,
     "text": "投資活動"
    }
   ],
@@ -1632,7 +1633,7 @@
    {
     "date": "2026-12-09",
     "mat": false,
-    "late": false,
+    "late": true,
     "text": "投資活動"
    }
   ],
@@ -2004,7 +2005,7 @@
    },
    {
     "date": "2026-12-10",
-    "mat": false,
+    "mat": true,
     "late": false,
     "text": "投資活動"
    }
@@ -2016,14 +2017,17 @@
     "text": "投資活動",
     "time": "15:00",
     "done": [
-     "d1"
+     "d1",
+     "d0"
     ]
    }
   ],
   "init": true,
   "mats": [
    "https://mopsov.twse.com.tw/nas/STR/495820261118M001.pdf",
-   "https://mopsov.twse.com.tw/nas/STR/495820261118E001.pdf"
+   "https://mopsov.twse.com.tw/nas/STR/495820261118E001.pdf",
+   "https://mopsov.twse.com.tw/nas/STR/495820261208M001.pdf",
+   "https://mopsov.twse.com.tw/nas/STR/495820261208E001.pdf"
   ]
  },
  "3715": {
@@ -2084,12 +2088,6 @@
   ],
   "warned": [],
   "meetings": [
-   {
-    "date": "2026-11-09",
-    "mat": true,
-    "late": false,
-    "text": "投資活動"
-   },
    {
     "date": "2026-11-11",
     "mat": true,
@@ -2693,7 +2691,9 @@
     "kind": "meeting",
     "text": "法說會",
     "time": "16:00",
-    "done": []
+    "done": [
+     "d1"
+    ]
    }
   ],
   "init": true
@@ -4390,7 +4390,7 @@
    },
    {
     "date": "2026-12-10",
-    "mat": false,
+    "mat": true,
     "late": false,
     "text": "投資活動"
    }
@@ -4402,7 +4402,8 @@
     "text": "投資活動",
     "time": "13:30",
     "done": [
-     "d1"
+     "d1",
+     "d0"
     ]
    }
   ],
@@ -4411,7 +4412,9 @@
    "https://mopsov.twse.com.tw/nas/STR/335720261112M001.pdf",
    "https://mopsov.twse.com.tw/nas/STR/335720261112E001.pdf",
    "https://mopsov.twse.com.tw/nas/STR/335720261118M001.pdf",
-   "https://mopsov.twse.com.tw/nas/STR/335720261118E001.pdf"
+   "https://mopsov.twse.com.tw/nas/STR/335720261118E001.pdf",
+   "https://mopsov.twse.com.tw/nas/STR/335720261209M001.pdf",
+   "https://mopsov.twse.com.tw/nas/STR/335720261209E001.pdf"
   ]
  },
  "3090": {
@@ -4532,7 +4535,7 @@
    {
     "date": "2026-12-09",
     "mat": false,
-    "late": false,
+    "late": true,
     "text": "投資活動"
    }
   ],
