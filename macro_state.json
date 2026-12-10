@@ -25,8 +25,8 @@
  ],
  "bls_calls": {
   "day": "2026-12-10",
-  "n": 13,
-  "last": 1796909123.35807
+  "n": 14,
+  "last": 1796909440.06598
  },
  "cpi": [
   2026,
@@ -57,7 +57,7 @@
   "2026-12-16|week": true
  },
  "last_errors": {
-  "bls": "TypeError(\"'NoneType' object is not subscriptable\")"
+  "bls": "<HTTPError 503: 'Service Unavailable'>"
  },
  "pce": [
   2026,
