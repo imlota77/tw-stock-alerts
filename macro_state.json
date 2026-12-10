@@ -25,8 +25,8 @@
  ],
  "bls_calls": {
   "day": "2026-12-10",
-  "n": 12,
-  "last": 1796908530.290114
+  "n": 13,
+  "last": 1796909123.35807
  },
  "cpi": [
   2026,
@@ -56,7 +56,9 @@
   "2026-11-18|res": true,
   "2026-12-16|week": true
  },
- "last_errors": {},
+ "last_errors": {
+  "bls": "TypeError(\"'NoneType' object is not subscriptable\")"
+ },
  "pce": [
   2026,
   10
