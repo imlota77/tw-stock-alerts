@@ -1459,12 +1459,6 @@
     "text": "投資活動"
    },
    {
-    "date": "2026-11-10",
-    "mat": false,
-    "late": true,
-    "text": "投資活動"
-   },
-   {
     "date": "2026-11-16",
     "mat": false,
     "late": true,
@@ -2275,20 +2269,7 @@
     "text": "投資活動"
    }
   ],
-  "reminders": [
-   {
-    "date": "2026-12-07",
-    "kind": "meeting",
-    "text": "投資活動",
-    "time": "10:00",
-    "done": [
-     "d3",
-     "d1",
-     "d0",
-     "soon"
-    ]
-   }
-  ],
+  "reminders": [],
   "init": true,
   "mats": [
    "https://mopsov.twse.com.tw/nas/STR/303720261111M001.pdf",
@@ -2724,7 +2705,8 @@
     "text": "法說會",
     "time": "16:00",
     "done": [
-     "d1"
+     "d1",
+     "d0"
     ]
    }
   ],
@@ -3060,12 +3042,6 @@
   "warned": [],
   "meetings": [
    {
-    "date": "2026-11-10",
-    "mat": false,
-    "late": true,
-    "text": "投資活動"
-   },
-   {
     "date": "2026-11-12",
     "mat": false,
     "late": true,
@@ -3108,20 +3084,7 @@
     "text": "投資活動"
    }
   ],
-  "reminders": [
-   {
-    "date": "2026-12-07",
-    "kind": "meeting",
-    "text": "投資活動",
-    "time": "09:00",
-    "done": [
-     "d3",
-     "d1",
-     "d0",
-     "soon"
-    ]
-   }
-  ],
+  "reminders": [],
   "init": true
  },
  "6257": {
@@ -3870,12 +3833,6 @@
   "warned": [],
   "meetings": [
    {
-    "date": "2026-11-10",
-    "mat": false,
-    "late": true,
-    "text": "投資活動"
-   },
-   {
     "date": "2026-11-16",
     "mat": false,
     "late": true,
@@ -4021,12 +3978,6 @@
    "dl115Q3_7"
   ],
   "meetings": [
-   {
-    "date": "2026-11-10",
-    "mat": true,
-    "late": false,
-    "text": "投資活動"
-   },
    {
     "date": "2026-11-18",
     "mat": false,
@@ -4491,14 +4442,7 @@
    "115Q3"
   ],
   "warned": [],
-  "meetings": [
-   {
-    "date": "2026-11-10",
-    "mat": true,
-    "late": false,
-    "text": "投資活動"
-   }
-  ],
+  "meetings": [],
   "reminders": [],
   "init": true,
   "mats": [
@@ -4576,18 +4520,6 @@
    }
   ],
   "reminders": [
-   {
-    "date": "2026-12-07",
-    "kind": "meeting",
-    "text": "投資活動",
-    "time": "09:00",
-    "done": [
-     "d3",
-     "d1",
-     "d0",
-     "soon"
-    ]
-   },
    {
     "date": "2026-12-09",
     "kind": "meeting",
