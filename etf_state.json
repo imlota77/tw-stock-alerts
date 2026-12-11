@@ -1890,7 +1890,7 @@
   }
  },
  "00990A": {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "hold": {
    "GOOGL US": [
     "ALPHABET INC-CL A",
@@ -1904,25 +1904,21 @@
     "PALO ALTO NETWORKS INC",
     85720
    ],
-   "PLTR US": [
-    "PALANTIR TECHNOLOGIES INC-A",
-    199842
-   ],
    "ANT US": [
     "ANTHROPIC PBC-CL A",
     311200
    ],
-   "2330": [
-    "台積電",
-    518000
-   ],
-   "SNOW US": [
-    "SNOWFLAKE INC",
-    113600
+   "PLTR US": [
+    "PALANTIR TECHNOLOGIES INC-A",
+    199842
    ],
    "MSFT US": [
     "MICROSOFT CORP",
     72160
+   ],
+   "SNOW US": [
+    "SNOWFLAKE INC",
+    113600
    ],
    "CRWD US": [
     "CROWDSTRIKE HOLDINGS INC - A",
@@ -1936,6 +1932,10 @@
     "AMAZON.COM INC",
     118980
    ],
+   "2330": [
+    "台積電",
+    451000
+   ],
    "SHOP US": [
     "SHOPIFY INC - CLASS A",
     190200
@@ -1943,6 +1943,10 @@
    "APP US": [
     "APPLOVIN CORP-CLASS A",
     61920
+   ],
+   "RBLX US": [
+    "ROBLOX CORP -CLASS A",
+    349900
    ],
    "AVGO US": [
     "BROADCOM INC",
@@ -1956,29 +1960,25 @@
     "BLOOM ENERGY CORP- A",
     113887
    ],
+   "FROG US": [
+    "JFROG LTD",
+    170308
+   ],
    "2454": [
     "聯發科",
-    193000
-   ],
-   "RBLX US": [
-    "ROBLOX CORP -CLASS A",
-    269000
+    156000
    ],
    "AMD US": [
     "ADVANCED MICRO DEVICES",
     42699
    ],
-   "FROG US": [
-    "JFROG LTD",
-    170308
-   ],
-   "3443": [
-    "創意",
-    87000
-   ],
    "ANET US": [
     "ARISTA NETWORKS INC",
     78500
+   ],
+   "U US": [
+    "UNITY SOFTWARE INC",
+    252100
    ],
    "FFIV US": [
     "F5 INC",
@@ -1992,49 +1992,53 @@
     "MICRON TECHNOLOGY INC",
     16425
    ],
-   "3711": [
-    "日月光投控",
-    614000
-   ],
-   "U US": [
-    "UNITY SOFTWARE INC",
-    177300
-   ],
-   "DDOG US": [
-    "DATADOG INC - CLASS A",
-    47200
+   "3443": [
+    "創意",
+    45000
    ],
    "4004 JP": [
     "RESONAC HOLDINGS CORP",
     100200
    ],
+   "8996": [
+    "高力",
+    226000
+   ],
    "4062 JP": [
     "IBIDEN CO LTD",
     238100
    ],
-   "8996": [
-    "高力",
-    226000
+   "DDOG US": [
+    "DATADOG INC - CLASS A",
+    47200
    ],
    "NTSK US": [
     "NETSKOPE INC-CL A",
     236400
    ],
+   "CSCO US": [
+    "CISCO SYSTEMS INC",
+    67200
+   ],
    "COHR US": [
     "COHERENT CORP",
     31500
-   ],
-   "SMTC US": [
-    "SEMTECH CORP",
-    71600
    ],
    "2383": [
     "台光電",
     60000
    ],
+   "SMTC US": [
+    "SEMTECH CORP",
+    71600
+   ],
    "6787 JP": [
     "MEIKO ELECTRONICS CO LTD",
     111900
+   ],
+   "3711": [
+    "日月光投控",
+    357000
    ],
    "STX US": [
     "SEAGATE TECHNOLOGY HOLDINGS",
