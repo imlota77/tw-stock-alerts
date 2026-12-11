@@ -2693,7 +2693,7 @@
   "meetings": [
    {
     "date": "2026-12-11",
-    "mat": false,
+    "mat": true,
     "late": false,
     "text": "法說會"
    }
@@ -2710,7 +2710,11 @@
     ]
    }
   ],
-  "init": true
+  "init": true,
+  "mats": [
+   "https://mopsov.twse.com.tw/nas/STR/645120261211M001.pdf",
+   "https://mopsov.twse.com.tw/nas/STR/645120261211E001.pdf"
+  ]
  },
  "4977": {
   "seen": [
