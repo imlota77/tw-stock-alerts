@@ -57,9 +57,7 @@
   "2026-12-16|week": true,
   "2026-12-16|d3": true
  },
- "last_errors": {
-  "bls": "<HTTPError 503: 'Service Unavailable'>"
- },
+ "last_errors": {},
  "pce": [
   2026,
   10
