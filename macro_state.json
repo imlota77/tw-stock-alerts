@@ -25,8 +25,8 @@
  ],
  "bls_calls": {
   "day": "2026-12-14",
-  "n": 4,
-  "last": 1797251125.1316
+  "n": 5,
+  "last": 1797251437.750528
  },
  "cpi": [
   2026,
@@ -57,7 +57,9 @@
   "2026-12-16|week": true,
   "2026-12-16|d3": true
  },
- "last_errors": {},
+ "last_errors": {
+  "bls": "<HTTPError 503: 'Service Unavailable'>"
+ },
  "pce": [
   2026,
   10
