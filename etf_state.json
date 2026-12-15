@@ -1882,67 +1882,67 @@
   }
  },
  "00990A": {
-  "date": "2026-12-11",
+  "date": "2026-12-14",
   "hold": {
    "META US": [
     "META PLATFORMS INC-CLASS A",
-    63840
+    75040
+   ],
+   "ANT US": [
+    "ANTHROPIC PBC-CL A",
+    358600
    ],
    "GOOGL US": [
     "ALPHABET INC-CL A",
     159480
    ],
-   "ANT US": [
-    "ANTHROPIC PBC-CL A",
-    311200
-   ],
    "PANW US": [
     "PALO ALTO NETWORKS INC",
-    85720
+    94440
    ],
    "PLTR US": [
     "PALANTIR TECHNOLOGIES INC-A",
     199842
    ],
-   "MSFT US": [
-    "MICROSOFT CORP",
-    72160
-   ],
    "SHOP US": [
     "SHOPIFY INC - CLASS A",
-    190200
+    214000
    ],
-   "CRWD US": [
-    "CROWDSTRIKE HOLDINGS INC - A",
-    131263
+   "NET US": [
+    "CLOUDFLARE INC - CLASS A",
+    108860
    ],
    "SNOW US": [
     "SNOWFLAKE INC",
     113600
    ],
+   "MSFT US": [
+    "MICROSOFT CORP",
+    72160
+   ],
+   "APP US": [
+    "APPLOVIN CORP-CLASS A",
+    70480
+   ],
    "AMZN US": [
     "AMAZON.COM INC",
     118980
    ],
-   "NET US": [
-    "CLOUDFLARE INC - CLASS A",
-    90220
+   "CRWD US": [
+    "CROWDSTRIKE HOLDINGS INC - A",
+    131263
    ],
-   "APP US": [
-    "APPLOVIN CORP-CLASS A",
-    61920
+   "AVGO US": [
+    "BROADCOM INC",
+    84680
    ],
    "2330": [
     "台積電",
     451000
    ],
-   "AVGO US": [
-    "BROADCOM INC",
-    73720
-   ],
    "RBLX US": [
     "ROBLOX CORP -CLASS A",
-    356000
+    382900
    ],
    "LLY US": [
     "ELI LILLY & CO",
@@ -1956,13 +1956,21 @@
     "JFROG LTD",
     170308
    ],
+   "U US": [
+    "UNITY SOFTWARE INC",
+    325100
+   ],
+   "NTSK US": [
+    "NETSKOPE INC-CL A",
+    466300
+   ],
    "ANET US": [
     "ARISTA NETWORKS INC",
     78500
    ],
-   "U US": [
-    "UNITY SOFTWARE INC",
-    252100
+   "OKTA US": [
+    "OKTA INC",
+    70844
    ],
    "FFIV US": [
     "F5 INC",
@@ -1972,10 +1980,6 @@
     "MICRON TECHNOLOGY INC",
     16425
    ],
-   "OKTA US": [
-    "OKTA INC",
-    61044
-   ],
    "CSCO US": [
     "CISCO SYSTEMS INC",
     73800
@@ -1984,21 +1988,17 @@
     "聯發科",
     81000
    ],
-   "8996": [
-    "高力",
-    226000
+   "3443": [
+    "創意",
+    45000
    ],
    "AMD US": [
     "ADVANCED MICRO DEVICES",
     19659
    ],
-   "3443": [
-    "創意",
-    45000
-   ],
-   "NTSK US": [
-    "NETSKOPE INC-CL A",
-    236400
+   "8996": [
+    "高力",
+    226000
    ],
    "RPRX US": [
     "ROYALTY PHARMA PLC- CL A",
