@@ -55,7 +55,8 @@
   "2026-11-18|day": true,
   "2026-11-18|res": true,
   "2026-12-16|week": true,
-  "2026-12-16|d3": true
+  "2026-12-16|d3": true,
+  "2026-12-16|eve": true
  },
  "last_errors": {},
  "pce": [
