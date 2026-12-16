@@ -150,12 +150,6 @@
   "warned": [],
   "meetings": [
    {
-    "date": "2026-11-16",
-    "mat": false,
-    "late": true,
-    "text": "投資活動"
-   },
-   {
     "date": "2026-11-19",
     "mat": false,
     "late": true,
@@ -485,12 +479,6 @@
   ],
   "warned": [],
   "meetings": [
-   {
-    "date": "2026-11-16",
-    "mat": false,
-    "late": true,
-    "text": "法說會"
-   },
    {
     "date": "2026-11-18",
     "mat": false,
@@ -4221,18 +4209,6 @@
   ],
   "meetings": [
    {
-    "date": "2026-11-16",
-    "mat": true,
-    "late": false,
-    "text": "投資活動"
-   },
-   {
-    "date": "2026-11-16",
-    "mat": true,
-    "late": false,
-    "text": "投資活動"
-   },
-   {
     "date": "2026-11-17",
     "mat": false,
     "late": true,
@@ -4328,12 +4304,6 @@
   ],
   "warned": [],
   "meetings": [
-   {
-    "date": "2026-11-16",
-    "mat": true,
-    "late": false,
-    "text": "投資活動"
-   },
    {
     "date": "2026-11-18",
     "mat": false,
@@ -5276,12 +5246,6 @@
   ],
   "meetings": [
    {
-    "date": "2026-11-16",
-    "mat": false,
-    "late": true,
-    "text": "投資活動"
-   },
-   {
     "date": "2026-11-18",
     "mat": false,
     "late": true,
@@ -5921,12 +5885,6 @@
     "text": "投資活動"
    },
    {
-    "date": "2026-11-16",
-    "mat": true,
-    "late": false,
-    "text": "投資活動"
-   },
-   {
     "date": "2026-11-23",
     "mat": false,
     "late": true,
@@ -6451,12 +6409,6 @@
   ],
   "meetings": [
    {
-    "date": "2026-11-16",
-    "mat": true,
-    "late": false,
-    "text": "投資活動"
-   },
-   {
     "date": "2026-12-09",
     "mat": true,
     "late": false,
@@ -6561,7 +6513,9 @@
     "kind": "meeting",
     "text": "投資活動",
     "time": "14:30",
-    "done": []
+    "done": [
+     "d1"
+    ]
    }
   ],
   "init": true
@@ -6677,12 +6631,6 @@
    "dl115Q3_3"
   ],
   "meetings": [
-   {
-    "date": "2026-11-16",
-    "mat": false,
-    "late": true,
-    "text": "投資活動"
-   },
    {
     "date": "2026-11-30",
     "mat": false,
