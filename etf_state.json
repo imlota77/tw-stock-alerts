@@ -1886,7 +1886,7 @@
   }
  },
  "00990A": {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "hold": {
    "META US": [
     "META PLATFORMS INC-CLASS A",
@@ -1904,53 +1904,49 @@
     "PALO ALTO NETWORKS INC",
     94440
    ],
-   "PLTR US": [
-    "PALANTIR TECHNOLOGIES INC-A",
-    199842
+   "NET US": [
+    "CLOUDFLARE INC - CLASS A",
+    108860
    ],
    "SHOP US": [
     "SHOPIFY INC - CLASS A",
     214000
    ],
-   "NET US": [
-    "CLOUDFLARE INC - CLASS A",
-    108860
-   ],
-   "SNOW US": [
-    "SNOWFLAKE INC",
-    113600
-   ],
-   "MSFT US": [
-    "MICROSOFT CORP",
-    72160
+   "PLTR US": [
+    "PALANTIR TECHNOLOGIES INC-A",
+    199842
    ],
    "APP US": [
     "APPLOVIN CORP-CLASS A",
     70480
    ],
-   "AMZN US": [
-    "AMAZON.COM INC",
-    118980
+   "MSFT US": [
+    "MICROSOFT CORP",
+    72160
    ],
    "CRWD US": [
     "CROWDSTRIKE HOLDINGS INC - A",
     131263
    ],
+   "AMZN US": [
+    "AMAZON.COM INC",
+    118980
+   ],
    "AVGO US": [
     "BROADCOM INC",
     84680
-   ],
-   "2330": [
-    "台積電",
-    451000
    ],
    "RBLX US": [
     "ROBLOX CORP -CLASS A",
     382900
    ],
-   "LLY US": [
-    "ELI LILLY & CO",
-    16290
+   "2330": [
+    "台積電",
+    451000
+   ],
+   "SNOW US": [
+    "SNOWFLAKE INC",
+    96560
    ],
    "BE US": [
     "BLOOM ENERGY CORP- A",
@@ -1960,13 +1956,17 @@
     "JFROG LTD",
     170308
    ],
-   "U US": [
-    "UNITY SOFTWARE INC",
-    325100
+   "LLY US": [
+    "ELI LILLY & CO",
+    13520
    ],
    "NTSK US": [
     "NETSKOPE INC-CL A",
     466300
+   ],
+   "U US": [
+    "UNITY SOFTWARE INC",
+    325100
    ],
    "ANET US": [
     "ARISTA NETWORKS INC",
@@ -1980,13 +1980,13 @@
     "F5 INC",
     31640
    ],
+   "CSCO US": [
+    "CISCO SYSTEMS INC",
+    105500
+   ],
    "MU US": [
     "MICRON TECHNOLOGY INC",
     16425
-   ],
-   "CSCO US": [
-    "CISCO SYSTEMS INC",
-    73800
    ],
    "2454": [
     "聯發科",
