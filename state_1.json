@@ -1263,7 +1263,7 @@
    {
     "date": "2026-12-17",
     "mat": false,
-    "late": false,
+    "late": true,
     "text": "投資活動"
    }
   ],
@@ -1348,12 +1348,6 @@
    "dl115Q3_3"
   ],
   "meetings": [
-   {
-    "date": "2026-11-17",
-    "mat": false,
-    "late": true,
-    "text": "投資活動"
-   },
    {
     "date": "2026-11-24",
     "mat": false,
@@ -3594,7 +3588,8 @@
     "text": "投資活動",
     "time": "14:00",
     "done": [
-     "d1"
+     "d1",
+     "d0"
     ]
    }
   ],
