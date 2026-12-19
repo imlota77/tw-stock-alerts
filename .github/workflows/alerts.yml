@@ -86,6 +86,7 @@ jobs:
           DISCORD_WEBHOOK_LEO: ${{ secrets.DISCORD_WEBHOOK_LEO }}
           DISCORD_WEBHOOK_WAFER: ${{ secrets.DISCORD_WEBHOOK_WAFER }}
           DISCORD_WEBHOOK_MACHINE: ${{ secrets.DISCORD_WEBHOOK_MACHINE }}
+          DISCORD_WEBHOOK_8234: ${{ secrets.DISCORD_WEBHOOK_8234 }}
           RESEND_ATTENTION: ${{ github.event.inputs.resend_attention }}
         run: |
           if [ -n "$RESEND_ATTENTION" ]; then
