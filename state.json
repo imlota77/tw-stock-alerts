@@ -6052,7 +6052,7 @@
   "meetings": [
    {
     "date": "2026-12-23",
-    "mat": false,
+    "mat": true,
     "late": false,
     "text": "投資活動"
    }
@@ -6070,7 +6070,11 @@
     ]
    }
   ],
-  "init": true
+  "init": true,
+  "mats": [
+   "https://mopsov.twse.com.tw/nas/STR/236720261223M001.pdf",
+   "https://mopsov.twse.com.tw/nas/STR/236720261223E001.pdf"
+  ]
  },
  "6285": {
   "seen": [
