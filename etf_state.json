@@ -1910,15 +1910,15 @@
   }
  },
  "00990A": {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "hold": {
-   "ANT US": [
-    "ANTHROPIC PBC-CL A",
-    387800
-   ],
    "META US": [
     "META PLATFORMS INC-CLASS A",
     75040
+   ],
+   "ANT US": [
+    "ANTHROPIC PBC-CL A",
+    387800
    ],
    "PLTR US": [
     "PALANTIR TECHNOLOGIES INC-A",
@@ -1938,7 +1938,7 @@
    ],
    "APP US": [
     "APPLOVIN CORP-CLASS A",
-    77840
+    81120
    ],
    "CRWD US": [
     "CROWDSTRIKE HOLDINGS INC - A",
@@ -1968,21 +1968,21 @@
     "SHOPIFY INC - CLASS A",
     123600
    ],
-   "FROG US": [
-    "JFROG LTD",
-    170308
-   ],
    "NTSK US": [
     "NETSKOPE INC-CL A",
     521700
+   ],
+   "RBLX US": [
+    "ROBLOX CORP -CLASS A",
+    268600
    ],
    "OKTA US": [
     "OKTA INC",
     88844
    ],
-   "AMD US": [
-    "ADVANCED MICRO DEVICES",
-    38059
+   "FROG US": [
+    "JFROG LTD",
+    170308
    ],
    "MSFT US": [
     "MICROSOFT CORP",
@@ -1992,25 +1992,21 @@
     "CISCO SYSTEMS INC",
     117996
    ],
+   "AMD US": [
+    "ADVANCED MICRO DEVICES",
+    29979
+   ],
    "FFIV US": [
     "F5 INC",
     31640
-   ],
-   "8996": [
-    "高力",
-    306000
-   ],
-   "RBLX US": [
-    "ROBLOX CORP -CLASS A",
-    163900
    ],
    "SNOW US": [
     "SNOWFLAKE INC",
     42600
    ],
-   "CLS US": [
-    "CELESTICA INC",
-    49560
+   "8996": [
+    "高力",
+    306000
    ],
    "2454": [
     "聯發科",
@@ -2020,25 +2016,29 @@
     "創意",
     45000
    ],
-   "MU US": [
-    "MICRON TECHNOLOGY INC",
-    10405
+   "ZS US": [
+    "ZSCALER INC",
+    28400
+   ],
+   "U US": [
+    "UNITY SOFTWARE INC",
+    151100
    ],
    "SMTC US": [
     "SEMTECH CORP",
     65800
    ],
-   "ZS US": [
-    "ZSCALER INC",
-    28400
-   ],
    "6324 JP": [
     "HARMONIC DRIVE SYSTEMS INC",
-    132200
+    163600
    ],
    "6787 JP": [
     "MEIKO ELECTRONICS CO LTD",
     69400
+   ],
+   "MU US": [
+    "MICRON TECHNOLOGY INC",
+    5295
    ],
    "LITE US": [
     "LUMENTUM HOLDINGS INC",
