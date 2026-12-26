@@ -111,7 +111,8 @@
     "text": "投資活動",
     "time": "14:30",
     "done": [
-     "d3"
+     "d3",
+     "d1"
     ]
    }
   ],
@@ -556,14 +557,7 @@
    "dl115Q3_1",
    "dl115Q3_0"
   ],
-  "meetings": [
-   {
-    "date": "2026-11-26",
-    "mat": true,
-    "late": false,
-    "text": "投資活動"
-   }
-  ],
+  "meetings": [],
   "reminders": [],
   "init": true,
   "mats": [
@@ -2288,19 +2282,7 @@
     "text": "投資活動"
    }
   ],
-  "reminders": [
-   {
-    "date": "2026-12-23",
-    "kind": "meeting",
-    "text": "投資活動",
-    "time": "14:00",
-    "done": [
-     "d1",
-     "d0",
-     "soon"
-    ]
-   }
-  ],
+  "reminders": [],
   "init": true,
   "mats": [
    "https://mopsov.twse.com.tw/nas/STR/497120261112M001.pdf",
@@ -3048,14 +3030,7 @@
    "115Q3"
   ],
   "warned": [],
-  "meetings": [
-   {
-    "date": "2026-11-26",
-    "mat": true,
-    "late": false,
-    "text": "投資活動"
-   }
-  ],
+  "meetings": [],
   "reminders": [],
   "init": true,
   "mats": [
@@ -3407,19 +3382,7 @@
     "text": "投資活動"
    }
   ],
-  "reminders": [
-   {
-    "date": "2026-12-23",
-    "kind": "meeting",
-    "text": "投資活動",
-    "time": "14:00",
-    "done": [
-     "d1",
-     "d0",
-     "soon"
-    ]
-   }
-  ],
+  "reminders": [],
   "init": true,
   "mats": [
    "https://mopsov.twse.com.tw/nas/STR/619620261222M001.pdf",
@@ -3807,12 +3770,6 @@
   ],
   "meetings": [
    {
-    "date": "2026-11-26",
-    "mat": false,
-    "late": true,
-    "text": "投資活動"
-   },
-   {
     "date": "2026-12-02",
     "mat": false,
     "late": true,
@@ -3872,14 +3829,7 @@
    "dl115Q3_7",
    "dl115Q3_3"
   ],
-  "meetings": [
-   {
-    "date": "2026-11-26",
-    "mat": true,
-    "late": false,
-    "text": "投資活動"
-   }
-  ],
+  "meetings": [],
   "reminders": [],
   "init": true,
   "mats": [
@@ -4470,14 +4420,7 @@
    "dl115Q3_7",
    "dl115Q3_3"
   ],
-  "meetings": [
-   {
-    "date": "2026-11-26",
-    "mat": true,
-    "late": false,
-    "text": "法說會"
-   }
-  ],
+  "meetings": [],
   "reminders": [],
   "init": true,
   "mats": [
