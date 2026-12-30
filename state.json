@@ -6331,14 +6331,7 @@
    "dl115Q3_7",
    "dl115Q3_3"
   ],
-  "meetings": [
-   {
-    "date": "2026-11-30",
-    "mat": false,
-    "late": true,
-    "text": "投資活動"
-   }
-  ],
+  "meetings": [],
   "reminders": [],
   "init": true,
   "mats": [
