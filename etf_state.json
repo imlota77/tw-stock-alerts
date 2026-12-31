@@ -1878,7 +1878,7 @@
   }
  },
  "00990A": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "hold": {
    "ANT US": [
     "ANTHROPIC PBC-CL A",
@@ -1888,17 +1888,17 @@
     "META PLATFORMS INC-CLASS A",
     77800
    ],
-   "PLTR US": [
-    "PALANTIR TECHNOLOGIES INC-A",
-    230642
+   "NET US": [
+    "CLOUDFLARE INC - CLASS A",
+    119820
    ],
    "PANW US": [
     "PALO ALTO NETWORKS INC",
     94440
    ],
-   "NET US": [
-    "CLOUDFLARE INC - CLASS A",
-    119820
+   "PLTR US": [
+    "PALANTIR TECHNOLOGIES INC-A",
+    230642
    ],
    "GOOGL US": [
     "ALPHABET INC-CL A",
@@ -1928,9 +1928,17 @@
     "ARISTA NETWORKS INC",
     119300
    ],
+   "NTSK US": [
+    "NETSKOPE INC-CL A",
+    570600
+   ],
    "2330": [
     "台積電",
     385000
+   ],
+   "OKTA US": [
+    "OKTA INC",
+    97144
    ],
    "RBLX US": [
     "ROBLOX CORP -CLASS A",
@@ -1940,33 +1948,29 @@
     "SHOPIFY INC - CLASS A",
     123600
    ],
-   "NTSK US": [
-    "NETSKOPE INC-CL A",
-    521700
-   ],
-   "OKTA US": [
-    "OKTA INC",
-    88844
-   ],
    "FROG US": [
     "JFROG LTD",
     170308
+   ],
+   "CSCO US": [
+    "CISCO SYSTEMS INC",
+    132996
+   ],
+   "FFIV US": [
+    "F5 INC",
+    36080
    ],
    "MSFT US": [
     "MICROSOFT CORP",
     36160
    ],
-   "CSCO US": [
-    "CISCO SYSTEMS INC",
-    117996
-   ],
-   "FFIV US": [
-    "F5 INC",
-    31640
-   ],
    "SNOW US": [
     "SNOWFLAKE INC",
     42600
+   ],
+   "6324 JP": [
+    "HARMONIC DRIVE SYSTEMS INC",
+    259100
    ],
    "U US": [
     "UNITY SOFTWARE INC",
@@ -1976,17 +1980,13 @@
     "聯發科",
     81000
    ],
-   "AMD US": [
-    "ADVANCED MICRO DEVICES",
-    18099
-   ],
    "ZS US": [
     "ZSCALER INC",
     28400
    ],
-   "6324 JP": [
-    "HARMONIC DRIVE SYSTEMS INC",
-    163600
+   "AMD US": [
+    "ADVANCED MICRO DEVICES",
+    18099
    ],
    "8996": [
     "高力",
