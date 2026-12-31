@@ -151,12 +151,6 @@
   "warned": [],
   "meetings": [
    {
-    "date": "2026-12-01",
-    "mat": false,
-    "late": true,
-    "text": "投資活動"
-   },
-   {
     "date": "2026-12-03",
     "mat": false,
     "late": true,
@@ -1023,12 +1017,6 @@
   ],
   "meetings": [
    {
-    "date": "2026-12-01",
-    "mat": true,
-    "late": false,
-    "text": "投資活動"
-   },
-   {
     "date": "2026-12-03",
     "mat": true,
     "late": false,
@@ -1144,7 +1132,9 @@
     "kind": "meeting",
     "text": "投資活動",
     "time": "09:00",
-    "done": []
+    "done": [
+     "d3"
+    ]
    }
   ],
   "init": true,
@@ -4516,12 +4506,6 @@
   "warned": [],
   "meetings": [
    {
-    "date": "2026-12-01",
-    "mat": false,
-    "late": true,
-    "text": "投資活動"
-   },
-   {
     "date": "2026-12-02",
     "mat": false,
     "late": true,
@@ -4651,12 +4635,6 @@
    "dl115Q3_0"
   ],
   "meetings": [
-   {
-    "date": "2026-12-01",
-    "mat": false,
-    "late": true,
-    "text": "投資活動"
-   },
    {
     "date": "2026-12-09",
     "mat": false,
