@@ -2678,7 +2678,8 @@
    "115/11/06|14:37:48|玉山金控將於2026年11月17日下午3點30分召開2026",
    "115/11/06|14:38:09|玉山金控受邀參加Morgan Stanley舉辦2026 A",
    "115/11/16|16:09:56|公告本公司提報董事會115年第3季合併財務報告",
-   "115/12/10|14:04:40|玉山金控受邀參加Citi舉辦Conference Call"
+   "115/12/10|14:04:40|玉山金控受邀參加Citi舉辦Conference Call",
+   "115/12/31|13:50:06|玉山金控受邀參加Goldman Sachs舉辦Asia Fi"
   ],
   "rev": [
    "11508",
@@ -2710,9 +2711,23 @@
     "mat": true,
     "late": false,
     "text": "投資活動"
+   },
+   {
+    "date": "2027-01-06",
+    "mat": false,
+    "late": false,
+    "text": "投資活動"
    }
   ],
-  "reminders": [],
+  "reminders": [
+   {
+    "date": "2027-01-06",
+    "kind": "meeting",
+    "text": "投資活動",
+    "time": "13:00",
+    "done": []
+   }
+  ],
   "init": true,
   "mats": [
    "https://mopsov.twse.com.tw/nas/STR/288420261117M001.pdf",
