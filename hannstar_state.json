@@ -14,7 +14,7 @@
   "2017/09/14|2017年第二季法人說明會",
   "2016/12/27|2016年第三季法人說明會"
  ],
- "fail_count": 10,
+ "fail_count": 11,
  "last_status": "fail: Page.goto: net::ERR_CONNECTION_REFUSED at https://www.hannstar.com/investors/conference\nCall log:\n  - navigating to \"htt",
  "warned_fail": true,
  "last_ok_date": "2026-12-30"
