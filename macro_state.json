@@ -25,9 +25,9 @@
   "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
  ],
  "bls_calls": {
-  "day": "2026-12-31",
-  "n": 26,
-  "last": 1798731929.061044
+  "day": "2027-01-01",
+  "n": 1,
+  "last": 1798761655.974214
  },
  "cpi": [
   2026,
