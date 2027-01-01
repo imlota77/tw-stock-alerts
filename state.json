@@ -1102,12 +1102,6 @@
   ],
   "meetings": [
    {
-    "date": "2026-12-02",
-    "mat": true,
-    "late": false,
-    "text": "法說會"
-   },
-   {
     "date": "2026-12-07",
     "mat": true,
     "late": false,
@@ -2258,12 +2252,6 @@
   ],
   "meetings": [
    {
-    "date": "2026-12-02",
-    "mat": false,
-    "late": true,
-    "text": "投資活動"
-   },
-   {
     "date": "2026-12-09",
     "mat": false,
     "late": true,
@@ -2495,18 +2483,6 @@
   ],
   "warned": [],
   "meetings": [
-   {
-    "date": "2026-12-02",
-    "mat": false,
-    "late": true,
-    "text": "投資活動"
-   },
-   {
-    "date": "2026-12-02",
-    "mat": false,
-    "late": true,
-    "text": "投資活動"
-   },
    {
     "date": "2026-12-03",
     "mat": false,
@@ -3328,12 +3304,6 @@
   ],
   "warned": [],
   "meetings": [
-   {
-    "date": "2026-12-02",
-    "mat": false,
-    "late": true,
-    "text": "投資活動"
-   },
    {
     "date": "2026-12-03",
     "mat": false,
@@ -4255,12 +4225,6 @@
   ],
   "meetings": [
    {
-    "date": "2026-12-02",
-    "mat": false,
-    "late": true,
-    "text": "投資活動"
-   },
-   {
     "date": "2026-12-07",
     "mat": false,
     "late": true,
@@ -4505,12 +4469,6 @@
   ],
   "warned": [],
   "meetings": [
-   {
-    "date": "2026-12-02",
-    "mat": false,
-    "late": true,
-    "text": "投資活動"
-   },
    {
     "date": "2026-12-09",
     "mat": false,
@@ -4798,12 +4756,6 @@
   ],
   "meetings": [
    {
-    "date": "2026-12-02",
-    "mat": false,
-    "late": true,
-    "text": "投資活動"
-   },
-   {
     "date": "2026-12-03",
     "mat": false,
     "late": true,
@@ -4926,14 +4878,7 @@
    "115Q3"
   ],
   "warned": [],
-  "meetings": [
-   {
-    "date": "2026-12-02",
-    "mat": true,
-    "late": false,
-    "text": "投資活動"
-   }
-  ],
+  "meetings": [],
   "reminders": [],
   "init": true,
   "mats": [
@@ -6541,19 +6486,7 @@
     "text": "投資活動"
    }
   ],
-  "reminders": [
-   {
-    "date": "2026-12-29",
-    "kind": "meeting",
-    "text": "投資活動",
-    "time": "14:30",
-    "done": [
-     "d1",
-     "d0",
-     "soon"
-    ]
-   }
-  ],
+  "reminders": [],
   "init": true,
   "mats": [
    "https://mopsov.twse.com.tw/nas/STR/158320261229M001.pdf",
