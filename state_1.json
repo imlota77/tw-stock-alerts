@@ -1708,7 +1708,9 @@
     "kind": "meeting",
     "text": "投資活動",
     "time": "13:00",
-    "done": []
+    "done": [
+     "d3"
+    ]
    }
   ],
   "init": true,
@@ -2084,12 +2086,6 @@
    "dl115Q3_0"
   ],
   "meetings": [
-   {
-    "date": "2026-12-02",
-    "mat": false,
-    "late": true,
-    "text": "投資活動"
-   },
    {
     "date": "2026-12-07",
     "mat": false,
@@ -3583,12 +3579,6 @@
   "warned": [],
   "meetings": [
    {
-    "date": "2026-12-02",
-    "mat": false,
-    "late": true,
-    "text": "投資活動"
-   },
-   {
     "date": "2026-12-15",
     "mat": false,
     "late": true,
@@ -3708,12 +3698,6 @@
    "dl115Q3_7"
   ],
   "meetings": [
-   {
-    "date": "2026-12-02",
-    "mat": false,
-    "late": true,
-    "text": "投資活動"
-   },
    {
     "date": "2026-12-03",
     "mat": false,
@@ -3849,12 +3833,6 @@
   "meetings": [
    {
     "date": "2026-12-03",
-    "mat": true,
-    "late": false,
-    "text": "投資活動"
-   },
-   {
-    "date": "2026-12-02",
     "mat": true,
     "late": false,
     "text": "投資活動"
@@ -4438,19 +4416,7 @@
     "text": "投資活動"
    }
   ],
-  "reminders": [
-   {
-    "date": "2026-12-29",
-    "kind": "meeting",
-    "text": "投資活動",
-    "time": "14:30",
-    "done": [
-     "d1",
-     "d0",
-     "soon"
-    ]
-   }
-  ],
+  "reminders": [],
   "init": true,
   "mats": [
    "https://mopsov.twse.com.tw/nas/STR/153020261229M001.pdf",
